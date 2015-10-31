@@ -8,4 +8,4 @@ A Node handles functionality common to all components, configuration, logging an
 
 A Sensor is a type of node, it puts messages into the system in response to some 'sensor'; the two methods to implement a Sensor are sensorFired, which returns a collection of a generic type (ie. events of some kind, names of new network devices, temperatures, times etc. ) and createMessages which processes this collection and usually puts messages in the outbox for sending. See [Test Sensor](https:/www.github.com/j-kidd/defyndian-test-sensor)
 
-An Actor is a type of node, it receives messages it registers for and then acts upon them. For each message it receives the actor calls handleMessage which implements the Actor specific logic. See [Test ACtor](https:/www.github.com/j-kidd/defyndian-test-actor)  
+An Actor is a type of node, it receives messages it registers for and then acts upon them. For each message it receives the actor calls handleMessage which implements the Actor specific logic. See [Test Actor](https:/www.github.com/j-kidd/defyndian-test-actor)  
